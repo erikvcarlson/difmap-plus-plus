@@ -2,3 +2,4 @@
 *.a
 difmap
 clean_compile_script_dev.sh
+*.log
