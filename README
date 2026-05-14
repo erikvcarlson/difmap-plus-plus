@@ -1,42 +1,73 @@
 COPYRIGHT INFORMATION
 ---------------------
-All files in this distribution except for the C code in the slalib_src
-directory are protected by the following copyright declaration.
+difmap++ is released under the BSD 3-Clause License.
 
-Copyright (c) 1992-2022 by the California Institute of Technology.
+Copyright (c) 2026, difmap++ contributors
+All rights reserved.
 
+See the LICENSE file for the full license text.
+
+ORIGIN
+-----------------------
+
+This project is a derivative work of DIFMAP, originally developed at the
+California Institute of Technology by Martin C. Shepherd.
+
+Original DIFMAP copyright:
+
+Copyright (c) 1992–2022
+California Institute of Technology
 Author: Martin C. Shepherd
 
-The C code in the slalib_src directory is included with permission
-from its author, Patrick Wallace. Slalib copying and usage
-restrictions are described in the README file in the slalib_src
-directory.
+Distribution of this derivative work is permitted with attribution and
+appropriate “no endorsement” language.
 
-The contents of the libtecla_src directory is copyright by the author,
-Martin Shepherd. See libtecla_src/LICENSE.TERMS for copyright details.
-If you are interested in using the tecla terminal-input library in
-your own programs please see libtecla_src/README.
-
-Permission to copy the difmap distribution is granted for
-non-commercial purposes on the understanding that neither the author,
-nor Caltech shall be held responsible for any adverse consequences
-resulting from its use. Difmap must not be re-distributed in a
-modified form without the author's explicit permission. No assurance
-of suitability for any purpose is implied by its availability for
-copying.
+This project is an independent derivative work and is NOT endorsed by
+the California Institute of Technology or Martin Shepherd.
 
 
-GENERAL INFORMATION
+Third-party components
+----------------------
+
+SLALIB
 -------------------
-This is the second major version of Difmap. Instead of reading the
-Caltech VLBI merge format, this version reads UV FITS files directly.
-Support for UV FITS files is limited to single-source files containing
-one frequency-id (one set of possibly differing IF frequencies).
-Multiple sub-arrays, IFs, spectral-line channels and polarizations are
-now supported.
 
-Difmap version 2.5q was designed to compile on computers running
-various flavors of Unix, Linux and MacOS X.
+The C code in the slalib_src directory is included with permission from
+its author, Patrick Wallace.
+
+SLALIB copying and usage restrictions are described in:
+slalib_src/README
+
+These files retain their own licensing and are not covered by the
+difmap++ BSD license.
+
+
+libtecla
+-----------------------
+
+The contents of the libtecla_src directory are copyrighted by
+Martin Shepherd.
+
+See:
+libtecla_src/LICENSE.TERMS
+
+for full licensing details.
+
+If you are interested in using the tecla terminal-input library in your
+own programs, see:
+libtecla_src/README
+
+These files retain their own licensing and are not covered by the
+difmap++ BSD license.
+
+
+DISCLAIMER OF ENDORSEMENT
+-------------------------
+
+Neither the name of the California Institute of Technology nor the name
+of Martin Shepherd may be used to endorse or promote products derived
+from this software without specific prior written permission.
+
 
 SHOPPING LIST
 -------------
@@ -53,50 +84,38 @@ To successfully install difmap you will need the following items:
     /pub/pgplot/. Older versions of PGPLOT will not work with this
     version of Difmap.
 
-GETTING THE LATEST DISTRIBUTION OF DIFMAP VIA A WEB-BROWSER
------------------------------------------------------------
+GETTING DIFMAP-PLUS-PLUS FROM GITHUB
+------------------------------------
 
-The latest version of difmap can be obtained from the following URL:
+The latest version of difmap-plus-plus is distributed via GitHub.
 
-  http://astro.caltech.edu/~mcs/difmap/index.html
+Clone the repository:
 
-In that directory you will find the latest difmap tar file, plus the
-difmap cookbook, which is a postscript file.
+  git clone https://github.com/erikvcarlson/difmap-plus-plus.git
 
-GETTING THE LATEST DISTRIBUTION OF DIFMAP VIA ANONYMOUS FTP
------------------------------------------------------------
+or download a source archive from the repository web page using the
+"Code → Download ZIP" button.
 
-It can also be obtained from the previous anonymous FTP URL,
-ftp.astro.caltech.edu. Supply the word, anonymous, as your username
-and send your email address as the corresponding password.
+After cloning or downloading, move into the source directory:
 
-For example:
+  cd difmap-plus-plus
 
-  % ftp ftp.astro.caltech.edu
-  Name (ftp.astro.caltech.edu:mcs): anonymous
-  331 Please specify the password.
-  Password: guest
-  ftp> pass
-  ftp> cd pub/difmap
-  ftp> binary
-  ftp> get difmap2.5q.tar.gz
-  ftp> get cookbook.ps.gz
-  ftp> quit
 
-UNPACKING DIFMAP FROM THE DOWNLOADED TAR FILE:
-----------------------------------------------
-Decide where you wish to unpack and compile difmap, place the
-compressed tar file that you just downloaded into that directory, then
-unpack the tar file as follows:
+UPDATING TO THE LATEST VERSION
+------------------------------
 
- tar xzf difmap2.5q.tar.gz
+If you cloned the repository using git, you can update your local copy
+at any time with:
 
-This will place all of the files found in the tar file under a
-subdirectory called ./uvf_difmap_2.5q Move into this subdirectory.
+  git pull
 
- cd uvf_difmap_2.5q/
 
-You are now ready to configure and build Difmap.
+BUILDING DIFMAP-PLUS-PLUS
+-------------------------
+
+Once inside the source directory, follow the build and configuration
+instructions in the INSTALL or BUILD documentation included with the
+repository.
 
 INSTALLATION INSTRUCTIONS
 -------------------------
@@ -181,10 +200,12 @@ if you are using csh or tcsh) and type:
 
 You should then see a message like:
 
-  Caltech difference mapping program - version 2.5q (3 Dec 2022)
-  Copyright (c) 1993-2022 California Institute of Technology. All Rights Reserved.
-  Type 'help difmap' to list difference mapping commands and help topics.
-  Started logfile: difmap.log on Sat Dec 3 11:28:35 2022
+  difmap++ - version 0.1 (14 May 2026)
+  Copyright (c) 2026, difmap-plus-plus contributors
+  
+  Based on DIFMAP (Caltech, Martin C. Shepherd).
+  Not endorsed by Caltech or the original author.
+  Started logfile: difmap.log on Thu May 14 17:18:44 2026
   0>
 
 Where 0> is the difmap prompt.
@@ -204,4 +225,4 @@ To get out of difmap, type:
 For a simple introduction to using Difmap, please read the Difmap
 Cookbook (written by Greg Taylor).
 
-Martin Shepherd  (mcs.shepherd at gmail.com)
+Erik Carlson  (erikvcarlson at gmail.com)

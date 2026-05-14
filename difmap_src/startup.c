@@ -28,7 +28,7 @@ int cdifmap_(void)
  * Write start-up message.
  */
 #include "version.h"
-  lprintf(stdout, "Copyright (c) 1993-2022 California Institute of Technology. All Rights Reserved.\n");
+  lprintf(stdout, "Copyright (c) 2026, difmap++ contributors.\n\nBased on DIFMAP (Caltech, Martin C. Shepherd).\nNot endorsed by Caltech or the original author.\n\n");
   lprintf(stdout, "Type 'help difmap' to list difference mapping commands and help topics.\n");
 /*
  * Start up the interface.
